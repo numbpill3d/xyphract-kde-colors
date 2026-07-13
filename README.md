@@ -2,7 +2,7 @@
 
 white red and subtle purple xyphract color scheme for kde plasma.
 
-![xyphract colors](screenshots/xyphract-live-plasma.png)
+![xyphract colors](screenshots/xyphract-colors-kde-store-showcase.png)
 
 ## install
 
